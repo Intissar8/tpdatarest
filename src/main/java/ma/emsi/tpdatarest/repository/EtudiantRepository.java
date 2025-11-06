@@ -9,5 +9,5 @@ import java.util.List;
 
 @RepositoryRestResource(path="students")
 public interface EtudiantRepository extends JpaRepository<Etudiant,Long> {
-    List<Etudiant> findEtudiantByNom(@Param("nom")String nom);
+    List<Etudiant> findEtudiantByNom(@Param("n")String nom);
 }
